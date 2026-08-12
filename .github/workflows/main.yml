@@ -43,7 +43,7 @@ jobs:
             py: "3.14"
           - os: windows-latest
             py: "3.14"
-          - os: macos-latest
+          - os: macos-12
             py: "3.14"
           - os: ubuntu-latest
             py: "3.13"
@@ -68,9 +68,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - image: macos-15
+          - image: macos-12
             platform: macos-arm64
-          - image: macos-15-intel
+          - image: macos-12
             platform: macos-x86_64
           - image: windows-2025
             platform: windows
